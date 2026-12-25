@@ -13,5 +13,14 @@ dependencies = [
     "langchain-openai>=1.1.7",
     "langchain-tavily>=0.2.16",
     "langgraph>=1.0.5",
+    "numpy>=2.0.0",
     "python-dotenv>=1.2.1",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "project"]
